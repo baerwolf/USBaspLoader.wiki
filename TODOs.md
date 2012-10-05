@@ -6,6 +6,7 @@ Version v0.9 TODOs:
   - size optimize code (some 8kb devices won't work at the moment because of to large .vectors)
   - fill gaps in fuse-settings (atmega32, atmega164 ...etc...)
   - (fix typo "Schematic.txt" instead "Schematic**s**.txt" within Readme.txt)
+  - remove "allhexfiles" residuals
   - others (fix possible bugs from reports)
 
 also:
