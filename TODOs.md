@@ -9,6 +9,8 @@ Version v0.9 TODOs:
   - remove "allhexfiles" residuals
   - others (fix possible bugs from reports)
 
+  - implement size-check
+
 also:
   - check atmega168
   - maybe add autoselection of features to the Makefile.inc
