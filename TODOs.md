@@ -6,6 +6,8 @@ Version v0.9 TODOs:
 
   - in case of DEactivated "BOOTLOADER_CAN_EXIT" we can save some memory, because we do not need "bootLoaderExit" (bootloaderconfig.h), "nullVector" (main.c) and "leaveBootloader" (main.c)
 
+  - in order to save again more memory create a new MACRO which may completly replaces the 1ms-delay loop within initForUsbConnectivity to an short inline-assembler 16bit countdown
+
   - add support for atmega324pa
   - fill gaps in fuse-settings (atmega32, atmega164 ...etc...)
   - others (fix possible bugs from reports)
