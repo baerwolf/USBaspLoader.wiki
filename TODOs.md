@@ -19,3 +19,40 @@ If the Software-sided protection of the bootloader is active, and if the flash i
 add at least 2 additional sections to code and move all the PROGMEM strings of the VUSB driver in such an section. (Maybe some USBdrv Code, too).
 Now, with a little bit of linker-magic, move such "unimportant" data ahead of the .vectors outside the BLS.
 Protect these data also via software from overwriding.)
+
+
+
+
+
+#define HAVE_FASTWAIT	0
+static void initForUsbConnectivity(void)
+{
+#if HAVE_FASTWAIT
+    /* (0.25s*F_CPU)/(4 cycles per loop) ~ (65536*magicwait)
+     * F_CPU/(16*65536) ~ magicwait
+     * F_CPU / 1048576 ~ magicwait
+     */
+    uchar magicwait = 1 + (F_CPU/1048576);
+#endif
+    usbInit();
+    /* enforce USB re-enumerate: */
+    usbDeviceDisconnect();  /* do this while interrupts are disabled */
+#if HAVE_FASTWAIT
+    asm volatile (
+      /*we really don't care what value Z has...
+       * ...if we loop 65536/F_CPU more or less...
+       * ...unimportant - just save some opcodes
+       */
+"sleeploop:" 	"sbiw	r30,	1	\n\t"
+		"sbci	%0,	0	\n\t"
+		"brne	sleeploop \n\t"
+      : "+d" (magicwait)
+      :
+      : "r30","r31"
+    );
+#else
+    _delay_ms(255);
+#endif
+    usbDeviceConnect();
+    sei();
+}
