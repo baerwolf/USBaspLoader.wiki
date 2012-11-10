@@ -4,6 +4,8 @@ Version v0.9 TODOs:
 
   - BUG: fix updater Makefile (rulde "usbasploader.raw:"), where  objectcopy (OBC) from raw to object needs command line parameter "-B \<avr-architecture\>". In case of atmega1284p this arch is avr51 and not avr4X so it will crash in version v0.85.
 
+  - in case of DEactivated "BOOTLOADER_CAN_EXIT" we can save some memory, because we do not need "bootLoaderExit" (bootloaderconfig.h), "nullVector" (main.c) and "leaveBootloader" (main.c)
+
   - add support for atmega324pa
   - fill gaps in fuse-settings (atmega32, atmega164 ...etc...)
   - others (fix possible bugs from reports)
