@@ -8,6 +8,8 @@ Version v0.9 TODOs:
 
   - in order to save again more memory create a new MACRO which may completly replaces the 1ms-delay loop within initForUsbConnectivity to an short inline-assembler 16bit countdown
 
+  - add new feature "spmmagic" protecting BLS from wrong calls to spm-interface
+
   - add support for atmega324pa
   - fill gaps in fuse-settings (atmega32, atmega164 ...etc...)
   - others (fix possible bugs from reports)
