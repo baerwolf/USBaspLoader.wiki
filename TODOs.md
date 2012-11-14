@@ -1,12 +1,5 @@
-Version v0.9 TODOs:
+later Version TODOs:
 
-  - add new feature "spmmagic" protecting BLS from wrong calls to spm-interface
-
-  - add support for atmega324pa
-  - fill gaps in fuse-settings (atmega32, atmega164 ...etc...)
-  - others (fix possible bugs from reports)
-
-also:
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
 If the Software-sided protection of the bootloader is active, and if the flash is big enough (>=4k?),
