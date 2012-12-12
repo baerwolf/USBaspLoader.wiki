@@ -1,7 +1,12 @@
 successfully tested devices:
 
 -  ATmega8 @ 16MHz
+-  ATmega8 @ 20MHz (overclocked!)
 -  ATmega8A @ 16MHz
+-  ATmega168A @ 16MHz (selected as "atmega168" since "atmega128a" will result in compile error)
+-  ATmega168A @ 20MHz (selected as "atmega168" since "atmega128a" will result in compile error)
+-  ATmega32 @ 16MHz
+-  ATmega32 @ 20MHz
 -  ATmega328p @ 16MHz
 -  ATmega644p @ 20MHz
 
@@ -12,6 +17,4 @@ successfully tested devices:
 
 
 upcoming device tests:
-
--  ATmega168A
--  ATmega32
+-  any suggestions?
