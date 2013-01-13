@@ -2,6 +2,8 @@ later Version TODOs:
 
   - new feature for clearing complete RAM on reset  
 
+  - prepare support for ATmega2560 series
+
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
 If the Software-sided protection of the bootloader is active, and if the flash is big enough (>=4k?),
