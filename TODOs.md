@@ -1,5 +1,7 @@
 later Version TODOs:
 
+  - migrate to new usbdrv version
+
   - new feature for clearing complete RAM on reset  
 
   - prepare support for ATmega2560 series
