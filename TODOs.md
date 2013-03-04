@@ -1,5 +1,7 @@
 later Version TODOs:
 
+  - switch to new default-layout with PD6 and PD7 swapped
+
   - migrate to new usbdrv version
 
   - new feature for clearing complete RAM on reset  
