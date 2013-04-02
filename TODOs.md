@@ -2,6 +2,8 @@ later Version TODOs:
 
   - fix "Error: symbol `__clearram' is already defined"
 
+  - Makefile *clean rules do not work properly in windows 
+
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
 If the Software-sided protection of the bootloader is active, and if the flash is big enough (>=4k?),
