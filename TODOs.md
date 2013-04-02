@@ -4,7 +4,7 @@ later Version TODOs:
 
   - Makefile *clean rules do not work properly in windows
 
-  - if not too large make position independend code by default
+  - if not too large make position independent code by default
 
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
