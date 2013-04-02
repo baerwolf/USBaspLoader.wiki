@@ -2,7 +2,9 @@ later Version TODOs:
 
   - fix "Error: symbol `__clearram' is already defined"
 
-  - Makefile *clean rules do not work properly in windows 
+  - Makefile *clean rules do not work properly in windows
+
+  - if not too large make position independend code by default
 
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
