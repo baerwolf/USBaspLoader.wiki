@@ -4,6 +4,9 @@ later Version TODOs:
 
   - Makefile *clean rules do not work properly in windows
 
+  - set EIND register on devices which use it to defined values at init3
+    (use clearram code for it - http://gcc.gnu.org/onlinedocs/gcc/AVR-Options.html)
+
   - really really optimize size of the code
 (rough idea for getting bootloader-section less utilized: 
 If the Software-sided protection of the bootloader is active, and if the flash is big enough (>=4k?),
