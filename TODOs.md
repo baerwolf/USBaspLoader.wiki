@@ -1,5 +1,7 @@
 later Version TODOs:
 
+  - Fix some datatype within main-code (main.c). Esp. use new "usbMsgLen_t" instead of uchar in USBFunctionSetup(). Also use "usbMsgPtr_t" instead uchar*.
+
   - fix "Error: symbol `__clearram' is already defined"
 
   - Makefile *clean rules do not work properly in windows
