@@ -1,5 +1,8 @@
 later Version TODOs:
 
+  - implement all USB releated stuff as USBPublic
+  - declare USBPublic as static (usbconfig.h) and adapt usbdrv correctly in order to save some bytes of memory
+
   - Fix some datatype within main-code (main.c). Esp. use new "usbMsgLen_t" instead of uchar in USBFunctionSetup(). Also use "usbMsgPtr_t" instead uchar*.
 
   - fix "Error: symbol `__clearram' is already defined"
