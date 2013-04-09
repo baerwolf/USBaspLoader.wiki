@@ -15,6 +15,8 @@ successfully tested devices:
 -  ATmega1284p @ 16MHz
 -  ATmega1284p @ 20MHz
 
+-  ATmega2560 @ 16MHz
+-  ATmega2560 @ 20MHz (overclocked!)
 
 
 
