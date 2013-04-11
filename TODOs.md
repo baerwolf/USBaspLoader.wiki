@@ -3,6 +3,8 @@ later Version TODOs:
   - implement all USB releated stuff as USBPublic
   - declare USBPublic as static (usbconfig.h) and adapt usbdrv correctly in order to save some bytes of memory
 
+  - implement serial as credits
+
   - fix complete "BUILDING AND INSTALLING" section of Readme.txt - this is still the old description of the preSPM-days!!
 
   - remove Changelog.txt, since it is git tracks changes now
