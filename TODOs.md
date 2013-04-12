@@ -4,6 +4,7 @@ later Version TODOs:
   - declare USBPublic as static (usbconfig.h) and adapt usbdrv correctly in order to save some bytes of memory
 
   - implement serial as credits
+  - clean up spminterface and main
 
   - fix complete "BUILDING AND INSTALLING" section of Readme.txt - this is still the old description of the preSPM-days!!
 
