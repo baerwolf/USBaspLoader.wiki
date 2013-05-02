@@ -1,5 +1,7 @@
 later Version TODOs:
 
+  - ATmega2561: ../firmware/spminterface.h:151:3: error: #error "bootloader__do_spm is not located after interrupts - sth. is very wrong here!"
+
   - implement all USB releated stuff as USBPublic
   - declare USBPublic as static (usbconfig.h) and adapt usbdrv correctly in order to save some bytes of memory
 
