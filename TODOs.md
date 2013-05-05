@@ -1,5 +1,7 @@
 later Version TODOs:
 
+  - fix (harmless?) warning through implicit declaration of nullVector();
+
   - implement all USB releated stuff as USBPublic
   - declare USBPublic as static (usbconfig.h) and adapt usbdrv correctly in order to save some bytes of memory
 
