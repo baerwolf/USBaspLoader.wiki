@@ -1,3 +1,5 @@
+  - abstract all spminterface "__do_spm_Ex_" to make MAGIC value programable
+
 later Version TODOs:
 
   - implement all USB releated stuff as USBPublic
