@@ -1,3 +1,7 @@
+  - fix Updater-Bug, when linked to high FLASH space (FLASHADDRESS > 64K - SIZEOF_new_firmware - "a little more") Void* always is 16Bit - for real addresses take FLASADDRESS into account! (http://www.mikrocontroller.net/topic/298174#3186932)
+
+  - cleanup some comments about the achievable size within spminterface.h
+
 later Version TODOs:
 
   - implement all USB releated stuff as USBPublic
