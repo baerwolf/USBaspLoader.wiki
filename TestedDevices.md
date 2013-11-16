@@ -12,6 +12,8 @@ successfully tested devices:
 -  ATmega328p @ 16MHz
 -  ATmega644p @ 20MHz
 
+-  ATmega128 @ 16MHz (only testing-branch)
+
 -  ATmega1284p @ 16MHz
 -  ATmega1284p @ 20MHz
 
